@@ -35,7 +35,22 @@ export const otherProjects: Project[] = [
     link: "https://www.doodlenoodle.dev",
     img: "/img/doodle-noodle.png",
     tags: ["TypeScript", "Next.js", "AWS"],
-    year: "July 2025",
+    year: "Jul 2025",
+    category: "apps",
+  },
+  {
+    name: "Deep Learning 4 Games",
+    slug: "dl4g",
+    shortDesc: "Can a horror game tell when you're scared?",
+    description:
+      "For our Deep Learning final, my team tested whether a horror game could read a player's fear through a webcam, comparing pretrained models (CLIP, DINOv3, ResNet-50) against a small CNN on the FER-2013 face dataset. " +
+      "I cleaned the data and trained the CNN from scratch, which beat ResNet-50 at 0.58 accuracy, though every model only caught about a third of the fear faces. " +
+      "Running it on a streamer's horror gameplay, it caught all three jump scares but read them as surprise, so a game would need a combined 'startle' score instead!",
+    role: "Built small CNN",
+    link: "https://github.com/gar018/dl4m_final",
+    img: "/img/startle_timeline.png",
+    tags: ["Python", "TensorFlow", "CNN"],
+    year: "Dec 2026",
     category: "apps",
   },
   {
@@ -65,21 +80,6 @@ export const otherProjects: Project[] = [
     img: "/img/script-doctor.png",
     tags: ["Python", "GPT-4", "A*"],
     year: "Feb 2025",
-    category: "apps",
-  },
-  {
-    name: "HSRN Virtual Meetup App",
-    slug: "hsrn-meetup",
-    shortDesc: "NYU IT × HSRN Data Center Robot meeting platform",
-    description:
-      "The HSRN Virtual Meeting App is a collaboration with NYU IT, building a web platform that enables virtual meetings with integrated remote control for data center robots. " +
-      "I developed 10+ Figma layouts for UI/UX design to ensure interface consistency, then implemented the frontend using React and Material UI. " +
-      "The platform bridges remote users with physical lab infrastructure through CoreLink, enabling real-time robot control from a browser.",
-    role: "Full-Stack Developer",
-    link: "https://github.com/lamarjambi/hsrn-meetup",
-    img: "/img/hsrn.png",
-    tags: ["React", "JavaScript", "Figma"],
-    year: "Oct 2024",
     category: "apps",
   },
 ];
