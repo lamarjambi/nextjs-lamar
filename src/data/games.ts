@@ -270,7 +270,7 @@ export const games: Game[] = [
       "re-work the intro camera pan to better contextualize the exit path, and smooth out animation cancellation triggers for cleaner combat feedback.\n\n" +
       
       "Would also love to flesh out the mechanics further and implement a weapon-health system, along with an inventory system :]",
-    video: "/videos/expelled-gameplay.mp4",
+    video: "/videos/expelled-gameplay2.mp4",
     thumbnail: "/img/thumbnail/expelled-thumbnail.png",
     status: "Completed",
     tags: ["Unity", "C#", "Attack Combo", "Teamwork"],
