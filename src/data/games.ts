@@ -88,7 +88,7 @@ export const games: Game[] = [
     results: "3Ds is still in active development, but it's playable start to finish: main menu, intro chat, city, club, " +
       "a four-lane song with hold notes, the miss-to-jumpscare loop, and a win sequence where the club fills with dancing " +
       "partygoers. The intro chat, loading screen, and NPC dialogue are written in C++. The city map went from about 9 fps " +
-      "to 40+ on my integrated GPU after I profiled it and turned off Lumen, Nanite, and Virtual Shadow Maps. After two " +
+      "to 60+ on my integrated GPU after I profiled it and turned off Lumen, Nanite, and Virtual Shadow Maps. After two " +
       "playtests, the arrows are bigger, the hold tails are easier to see, and Song 1 is now an original track by RiVER. " +
       "Next up: the cliffhanger ending, more horror in the maps, and packaging the demo for release >:3",
     img: "/img/thumbnail/3ds-thumbnail2.PNG",
