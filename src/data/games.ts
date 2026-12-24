@@ -29,7 +29,7 @@ export type Game = {
 
 export const games: Game[] = [
   {
-    name: "Dance, Dance, Die (3Ds)",
+    name: "Dance, Dance, Die!! (3Ds!!)",
     slug: "dance-dance-die",
     featured: true,
     shortDesc: "You showed up to a Halloween party in Bushwick. The door locked behind you. Now DANCE!!",
@@ -40,7 +40,7 @@ export const games: Game[] = [
       "Collaborated with a level designer and music composer; owning game design and all gameplay development",
     ],
     description:
-      "Dance, Dance, Die (3Ds) is a first-person rhythm horror game set in Bushwick on Halloween night. You show up to a club " +
+      "Dance, Dance, Die!! (3Ds!!) is a first-person rhythm horror game set in Bushwick on Halloween night. You show up to a club " +
       "party, but no one is there. The door locks, the music starts, and the only way out is to dance. Hit the notes to survive. " +
       "Miss three and you get a jumpscare >:3",
     role: "Game Designer, Gameplay Programmer",
@@ -50,7 +50,7 @@ export const games: Game[] = [
     designDocImages: ["/img/design-doc/3ds-doc1.png", "/img/design-doc/3ds-doc2.png", "/img/design-doc/3ds-doc3.png", "/img/design-doc/3ds-doc4.png", "/img/design-doc/3ds-doc5.jpg"],
     designDocLink: "https://docs.google.com/document/d/1tTtxZwsyKF8KON_052Dtuo76aP4wTwPmAEXqh4nasIY/edit?usp=sharing",
     designDocNote:
-      "3Ds is built around the jam theme 'Helpless': you're trapped in a haunted club, and the only way out is to dance. " +
+      "3Ds!! is built around the jam theme 'Helpless': you're trapped in a haunted club, and the only way out is to dance. " +
       "You get two misses. The third is a jumpscare, and the song restarts. No retry button, no checkpoints, no pausing.\n\n" +
 
       "Notes scroll down four lanes to a hit zone in time with the music: arrow keys on keyboard, △ ○ □ ✕ on a controller. " +
@@ -85,7 +85,7 @@ export const games: Game[] = [
       { text: "audio2chart", href: "https://github.com/lamarjambi/audio2chart" },
     ],
 
-    results: "3Ds is still in active development, but it's playable start to finish: main menu, intro chat, city, club, " +
+    results: "3Ds!! is still in active development, but it's playable start to finish: main menu, intro chat, city, club, " +
       "a four-lane song with hold notes, the miss-to-jumpscare loop, and a win sequence where the club fills with dancing " +
       "partygoers. The intro chat, loading screen, and NPC dialogue are written in C++. The city map went from about 9 fps " +
       "to 60+ on my integrated GPU after I profiled it and turned off Lumen, Nanite, and Virtual Shadow Maps. After two " +

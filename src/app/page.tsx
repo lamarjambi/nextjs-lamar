@@ -564,6 +564,16 @@ function SocialIcons() {
           </div>
         </a>
       </div>
+      <div className="relative group">
+        <span className="absolute -top-7 left-1/2 -translate-x-1/2 text-xs font-courier-prime text-[#547DFD] bg-[#FAF0DD] px-2 py-0.5 rounded-full whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">Substack</span>
+        <a href="https://substack.com/@playlamar" target="_blank" rel="noopener noreferrer">
+          <div className="w-10 h-10 bg-[#EC6BA7] rounded-full flex items-center justify-center hover:scale-110 hover:bg-[#547DFD] transition-all">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="white" viewBox="0 0 16 16">
+              <path d="M15 3.604H1v1.891h14v-1.89ZM1 7.208V16l7-3.926L15 16V7.208zM15 0H1v1.89h14z"/>
+            </svg>
+          </div>
+        </a>
+      </div>
     </div>
   );
 }
@@ -700,7 +710,7 @@ export default function Home() {
           >
             play.lmjambi@gmail.com
           </a>
-          <p className="font-dokdo text-[#702C95]/60 text-md mt-1">last updated 12/18/2026</p>
+          <p className="font-dokdo text-[#702C95]/60 text-md mt-1">last updated 12/23/2026</p>
         </footer>
       </div>
 
@@ -725,7 +735,7 @@ export default function Home() {
               </a>
               <p className="font-courier-prime text-[#702C95] text-xl mt-4 max-w-4xl leading-relaxed">
                 I'm a 4th year studying Integrated Design & Media at NYU Tandon, with concentrations
-                in Game Design and Computer Science. Currently working on <a href="/games/dance-dance-die" className="text-[#EC6BA7] underline hover:text-[#547DFD] transition-colors"><strong>Dance, Dance, Die</strong></a> with the Real Eaters Club!  
+                in Game Design and Computer Science. Currently working on <a href="/games/dance-dance-die" className="text-[#EC6BA7] underline hover:text-[#547DFD] transition-colors"><strong>Dance, Dance, Die!!</strong></a> with the Real Eaters Club!  
                 I grew up in the mermaid capital that is Jeddah, Saudi Arabia, and I&apos;m
                 currently based in Brooklyn, NY :P
                 <br></br>
@@ -835,7 +845,7 @@ export default function Home() {
             play.lmjambi@gmail.com
           </a>
           <p className="font-dokdo text-[#702C95]/60 text-md">
-            last updated 12/18/2026
+            last updated 12/23/2026
           </p>
         </footer>
 
